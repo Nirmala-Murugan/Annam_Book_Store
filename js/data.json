@@ -1,0 +1,198 @@
+{
+  "banner": [
+    {
+      "image": "https://placehold.co/1600x600/6b2737/f5ecd9?font=playfair-display&text=Annam+Books+Store",
+      "title": "Welcome to Annam Books Store",
+      "subtitle": "Where every page finds its reader"
+    },
+    {
+      "image": "https://placehold.co/1600x600/2b2118/c9a35d?font=playfair-display&text=New+Arrivals+Weekly",
+      "title": "Fresh Off the Press",
+      "subtitle": "New arrivals added every week"
+    },
+    {
+      "image": "https://placehold.co/1600x600/8a9a5b/2b2118?font=playfair-display&text=Visit+Our+Reading+Corner",
+      "title": "Visit Our Reading Corner",
+      "subtitle": "Browse, sip coffee, stay a while"
+    },
+    {
+      "image": "https://placehold.co/1600x600/c9a35d/2b2118?font=playfair-display&text=Free+Local+Delivery",
+      "title": "Free Local Delivery",
+      "subtitle": "On every order above ₹499"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Silent Orchard",
+      "author": "Meera Rajan",
+      "category": "Fiction",
+      "price": 349,
+      "image": "https://m.media-amazon.com/images/P/B0GKXJKZT6.01._SCLZZZZZZZ_SX500_.jpg",
+      "description": "A quiet, aching story of three sisters and the land that raised them."
+    },
+    {
+      "id": 2,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Fiction",
+      "price": 425,
+      "image": "https://images.openai.com/static-rsc-4/s4AzHP0pXIjVfh-PuqQsxjl8QccTK0jAIcCgBfMkbQqpZd04bcudnKJUiCZpke1qG8a2vqf3-JtOv04C1_5E2V_pBUrQrfbYAt52aWhQ0VWC0a0TOIX23NA5ykRKrdN0JSVJdhjnxbNyZ_HfnNVsJQnyKhE4zo__eOvhTmrzkanjr3FV5oBuxuNfnXgXU_8y?purpose=fullsize",
+      "description": "The novel explores racial prejudice, empathy, and moral integrity."
+    },
+    {
+      "id": 3,
+      "title": "Lonely Planet India",
+      "author": "Lakshmi Iyer",
+      "category": "Travel",
+      "price": 299,
+      "image": "https://images.openai.com/static-rsc-4/K1sHwgkXoPI-mIhEO4sqNjyvyb8RdLIMKf9t7TCxCpHMCbjQzID_OV0TPBsDfFyLeK_uGfw10EBrEUN4b7Eq_GBq72x0JNDp5PwuP69Z27Ur4at7n9a-dJPe5f7O1LVreCDjVuOkzc_mEVPDfrfh-igzZLJGTAmvJzWo6Q-ZsLE_kmonvb0PTOgrTP4ANeqR?purpose=fullsize",
+      "description": "publisher's flagship country guides, known for combining practical travel information."
+    },
+    {
+      "id": 4,
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "category": "Science",
+      "price": 399,
+      "image": "https://images.openai.com/static-rsc-4/Hs5NGE9ueifUvgbGMOhrgwPKVdxTGGm9HYGgncXMpjcSFH8l4W1XDZfJ_ebzUFHd4D6-6w_bTJOb3SPPJ7igyqjnGXQR-m80j_4LHFW2Gn6dQx3oCkLNXF016DEcOHmQfhVd-JEzensoDpk7xvs8e8zMyf7kfrKRXVn7eaLfI76zoShfM_4drq3y-mZ4THPK?purpose=fullsize",
+      "description": "Explains the universe, black holes, and time in simple language."
+    },
+    {
+      "id": 5,
+      "title": "Letters to a Young Poet",
+      "author": "Rainer Maria Rilke",
+      "category": "Poetry",
+      "price": 199,
+      "image": "https://m.media-amazon.com/images/I/61Y+K-y2J0L._SL1360_.jpg",
+      "description": "Tender verses written for every beginner who picks up a pen."
+    },
+    {
+      "id": 6,
+      "title": "Stories for Tomorrow's Founders",
+      "author": "Kalvin Chinyere",
+      "category": "Business",
+      "price": 399,
+      "image": "https://m.media-amazon.com/images/I/71+Yq1dJ3TL._AC_UY327_FMwebp_QL65_.jpg",
+      "description": "Case studies of builders who turned ideas into institutions."
+    },
+     {
+      "id": 7,
+      "title": "தூவிகளின் நிகண்டு",
+      "author": "இனிதி",
+      "category": "Tamil Books",
+      "price": 399,
+      "image": "https://iraivibooks.com/wp-content/uploads/2025/05/thoovigalin-nigandu-scaled.webp",
+      "description": "வழியில் பறவைகள் உதிர்த்து சென்ற இறகுகளை சேகரித்து நினைவுகளாக மாற்றி இப்புத்தகத்தில் தொகுத்து வைத்திருக்கிறேன்."
+    },
+     {
+      "id": 8,
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel ",
+      "category": "General",
+      "price": 159,
+      "image": "https://images.openai.com/static-rsc-4/bm-cyXP6O1PowOpT0fd2zwvU-mXgMrm8Mi3oRZpGGUQB7knm79FqMVtrO9bFRAGO7nEdgv47-RobD0DcYtVKr76pKIC8jko7hY_n6KrjCvQnr-JuKITpLXBV3fT2YZL0PHnMT9B1atrzAJ8fqhcK7AAr4x_SSecaxMTynkF6eIoI_eXzmrrW5lTLgYuecgtr?purpose=fullsize",
+      "description": "Explains the behavioral side of wealth and investing"
+    },
+    {
+      "id": 9,
+      "title": "The Last Lighthouse Keeper",
+      "author": "Alan Titchmarsh ",
+      "category": "Fiction",
+      "price": 167,
+      "image": "https://m.media-amazon.com/images/I/61a4VtyYFkL._AC_UY327_FMwebp_QL65_.jpg",
+      "description": "A solitary keeper's last winter on a forgotten coast."
+    }, 
+    {
+      "id": 10,
+      "title": "Into the Wild",
+      "author": "Jon Krakauer",
+      "category": "Travel",
+      "price": 425,
+      "image": "https://images.openai.com/static-rsc-4/8-64NG9UJRjVZoSexYvVSHEWKsGkW3lsvH-sKG7KIy6nmbwMqyD11JvGCW46qVQY_kRYheIYI2QtL8ZsJ5Rdu7xkCx_Q14Gxheev9yBFa5ojfvq6OSO9TExxSJL3zz4PegwDHBpMb5fWyjd1Y95D1zk-IXvV6oYeIcwkMLcE7-7QxIKlAgJnCaTw6_XETGuO?purpose=fullsize",
+      "description": "The true story of a young man seeking freedom in Alaska."
+    },
+    {
+      "id": 11,
+      "title": "Milk and Honey",
+      "author": "Rupi Kaur",
+      "category": "Poetry",
+      "price": 449,
+      "image": "https://images.openai.com/static-rsc-4/JrnqqaKK31hCtqI8HgxqLUFIbTfqCTk0oTo51YDf8ToP3XrI1QMrENSaqT1VWYzB0xwVm2EO3iFm_AYatqBP6Q-NDnA4-GmuMr7ycWHv1eL7XK44o4mJPRdut0zecQ2UvKPjLmCP0GE5eX4W46DSWuTH2p41CuLCyaPU9TO1Slh1NxxWoSqTYf4Rg0MyX7ey?purpose=fullsize",
+      "description": "Modern poems on love, loss, and healing."
+    },
+    {
+      "id": 12,
+      "title": "Mind Over Markets",
+      "author": "Vikram Sundaram",
+      "category": "Business",
+      "price": 399,
+      "image": "https://m.media-amazon.com/images/I/81Gznwfs17L._AC_UY327_FMwebp_QL65_.jpg",
+      "description": "The behavioural psychology behind every investment decision."
+    },
+     {
+      "id": 12,
+      "title": "Kashi: Secret Of The Black Temple",
+      "author": " Vineet Bajpai",
+      "category": "Fiction",
+      "price": 245,
+      "image": "https://m.media-amazon.com/images/I/71sSFnSWN2L._SL1200_.jpg",
+      "description": "Fiction novel that blends mythology and history with a modern-day thriller."
+    },
+      {
+      "id": 14,
+      "title": "ஒரு மனிதன் ஒரு வீடு ஒரு உலகம்",
+      "author": "ஜெயகாந்தன்",
+      "category": "Tamil Books",
+      "price": 150,
+      "image":"https://iraivibooks.com/wp-content/uploads/2026/01/thursday-22-01-scaled.webp",
+      "description": "வட்டாரம், சாதி, மதம், மொழி, இனம் என எந்த அடையாளமும் அற்ற உலகக் குடிமகன்."
+    },
+    {
+      "id": 15,
+      "title": "Salt, Fat, Acid, Heat",
+      "author": "Samin Nosrat",
+      "category": "Cooking",
+      "price": 799,
+      "image": "https://images.openai.com/static-rsc-4/hnufUK8WbFd12xXwsCdm2BKlR0pRW_Zvo9Wt1spc9pT-jRc-4OsQm9dAqgAmRwJvBQY-yLl_C9GKeuiFLDuFfRu04l2pGuws-F-fWHBk3ywRHwsgS3gh-ZjfYz1qj8TMWSDYddGjQwlBy0nNyffdQDHkyPpRB3Oh_1PPxQR1LnbOKpTxhFs1sPUDKVze25dh?purpose=fullsize",
+      "description": "Fiction novel that blends mythology and history with a modern-day thriller."
+    },
+    {
+      "id": 16,
+      "title": "மெல்ல செத்து மீண்டு வா",
+      "author": "க்ரிஷ் பாலா",
+      "category": "Tamil Books",
+      "price": 180,
+      "image": "https://iraivibooks.com/wp-content/uploads/2025/09/sept-10s-et-2-22-595x939.webp",
+      "description": "மெல்ல செத்து மீண்டு வருவோம்..!"
+    },
+     {
+      "id": 17,
+      "title": "Atomic Habits",
+      "author": "James Clear ",
+      "category": "General",
+      "price": 199,
+      "image": "https://images.openai.com/static-rsc-4/bu7HqkRgs0NCTIO_Fiu_7yoU5ji6JsSvDVq0GGShMXdXR1oNjdXuXRcimnK6z7ofjPRqrGGwB06_oUDvI5L4tTKj0sKXpVlhKVmgq_3_qQrzYfli4GtzkNxlt9ZB4qFAq-ryNmJaihl4sLvAtdC5e1T551SRVkTJV7AU7I1VXgtOefYsT8xcaYURa37qtKSC?purpose=fullsize",
+      "description": "Build lasting habits through small daily improvements"
+    },
+     {
+      "id": 18,
+      "title": "Ikigai",
+      "author": "Héctor García",
+      "category": "General",
+      "price": 133,
+      "image": "https://m.media-amazon.com/images/I/71bHXMEprTL._SL1500_.jpg",
+      "description": "The Japanese Secret to a Long and Happy Life."
+    },
+    {
+      "id": 19,
+      "title": "Blue Highways",
+      "author": "William Least Heat-Moon",
+      "category": "Travel",
+      "price": 325,
+      "image": "https://images.openai.com/static-rsc-4/OeaUPMVvYUtl7vam1W9Kzkzl--aVfS1mcmCOjflv0ByMs9cXU4IlaAkCO8zxL4qySoj1z25xG3myzKKId5_dVz-70q7c1TvrX0tJSQ_V5JJAeradL7np3U9SQZdo6iOFMGYRPpW-5tchv7n4ZyygKBEJcj07zpY8fgCLizd6XJunL5WEts7WzV0d-inTxuLv?purpose=fullsize",
+      "description": "A journey through forgotten roads and small-town America."
+    }
+   
+  ]
+}
